@@ -3,37 +3,49 @@
 A responsive single-page website for the **LLM Cognition Lab**, based at **NBIC · University of Tehran**. The visual direction is an editorial, minimalist academic profile inspired by the clarity and restraint of [momen-nejad.org](https://www.momen-nejad.org/) without copying its content or assets.
 
 ## Contents
-- `index.html` — homepage, research programmes, approach, researcher profile, links, and contact.
-- `assets/styles.css` — responsive styling and visual system.
-- `assets/site.js` — mobile navigation, accessibility support, and dynamic footer year.
-- `assets/favicon.svg` — custom icon.
-- `assets/og-card.svg` — social-sharing preview image.
-- `.nojekyll` — GitHub Pages configuration helper.
+
+```text
+LLM-Cognition-Lab/
+├── index.html
+├── README.md
+├── .nojekyll
+└── assets/
+    ├── favicon.svg
+    ├── og-card.svg
+    ├── site.js
+    └── styles.css
+```
 
 ## Preview locally
-Open `index.html` in a browser, or run:
+
+Open `index.html` in a browser, or run a local server from this directory:
+
 ```bash
 python -m http.server 8000
 ```
+
 Then visit http://localhost:8000.
 
-## Publish
-This folder is placed inside the existing public repository `Behnam-css/Narrative-Mind-Lab`, so it can be published as a subpath without changing the current companion website.
+## GitHub Pages publication
 
-1. In GitHub, open **Behnam-css/Narrative-Mind-Lab → Settings → Pages**.
-2. Confirm GitHub Pages is enabled and deployed from the `main` branch using the repository root.
-3. The lab site will be available at:
+The complete website source is uploaded to the existing public repository `Behnam-css/Narrative-Mind-Lab` in the `LLM-Cognition-Lab/` subdirectory. This keeps your existing Narrative Mind Lab website intact.
 
-   https://behnam-css.github.io/Narrative-Mind-Lab/LLM-Cognition-Lab/
+The intended site address is:
 
-No build step, package manager, or backend is required. Keep the `assets` folder beside `index.html`.
+**https://behnam-css.github.io/Narrative-Mind-Lab/LLM-Cognition-Lab/**
+
+Because the companion site already uses GitHub Pages, the new subfolder should be served as part of the same project site. Check **Repository → Settings → Pages** and confirm that the source remains `main` / root. No build step or backend is required.
+
+To maintain the existing project-site URL, keep `LLM-Cognition-Lab/` as a subfolder. To publish it as a standalone URL such as `https://behnam-css.github.io/LLM-Cognition-Lab/`, create a separate repository named `LLM-Cognition-Lab` and place these files at its root.
 
 ## Before treating this as the official lab page
+
 - Confirm that **NBIC** is the preferred public affiliation wording and whether the lab should be called a formal institutional lab or a research group based at NBIC.
 - Confirm the exact preferred wording for the previous postdoctoral appointment.
-- Add verified publication records, projects, and team members as appropriate. The site links to Google Scholar instead of inventing citation metadata.
-- Add an institutional email address only when you have a public address you want displayed.
+- Add verified publication records, projects, and team members as appropriate. The site links to Google Scholar rather than inventing citation metadata.
+- The public contact email shown on the linked Narrative Mind Lab page has been included; change it if you prefer a different contact address.
 - Replace the initials panel with a portrait and official institutional logo only if you wish; the current initials are an intentional placeholder, not an inferred photograph or official logo.
 
-## Implementation
-Semantic HTML, responsive CSS, plain JavaScript, vector artwork, keyboard-operable navigation, a skip link, reduced-motion support, and no analytics or tracking scripts. Google Fonts are requested remotely with system-font fallbacks.
+## Accessibility and implementation
+
+Semantic HTML, responsive CSS, plain JavaScript, custom vector artwork, keyboard-operable mobile navigation, a skip link, reduced-motion support, and no analytics or tracking scripts. Google Fonts are requested remotely with system-font fallbacks.
